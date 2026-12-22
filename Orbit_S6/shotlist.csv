@@ -1,0 +1,2 @@
+shot,project,scene,camera,first,last,fps,seconds,width,height,action,post,audio,render,preview
+S01,01_project/Orbit_S6.blend,S01 • First play,CAM_S01,1,240,24,10.000,1280,720,"001–023 夹取准备 / 024–078 抬起平移 / 079–096 落座松夹 / 097–113 按下播放 / 114–229 播放与灯阵 / 230–240 回到待机",05_edit/assemble.py,06_audio/First_Play.wav,04_render/S01/S01_%04d.png,08_preview/S01_proxy.mp4

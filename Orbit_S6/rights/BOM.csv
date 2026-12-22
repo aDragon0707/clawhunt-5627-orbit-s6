@@ -1,0 +1,10 @@
+item,delivered,origin,source_or_evidence,third_party_material,credit,rights_status
+音箱与控制面板,01_project/Orbit_S6.blend,本单程序化建模,01_project/build_scene.py,无导入素材,待签约方确认,未签
+机械臂及驱动骨骼,01_project/Orbit_S6.blend,本单自建骨骼及关键帧,01_project/build_scene.py,无导入素材,待签约方确认,未签
+场景与灯光及镜头,01_project/Orbit_S6.blend,本单建模与相机曲线,01_project/build_scene.py,无外部 HDRI 或照片,待签约方确认,未签
+ORBIT 字形及图标,01_project/Orbit_S6.blend,本单几何绘制,01_project/build_scene.py,无外部字库或品牌图文件,未进行名称商标检索,未签
+机械拟音,06_audio/Mechanism.wav,本单振荡器及固定种子噪声,05_edit/score.py,无采样包,待签约方确认,未签
+音乐,06_audio/Motif.wav,本单编写的音符与合成器,05_edit/score.py,无录音及预制循环,待签约方确认,未签
+混音,06_audio/First_Play.wav,以上两轨直接混合,05_edit/score.py,无外部素材,待签约方确认,未签
+序列及输出,04_render/ 07_output/ 08_preview/,本单工程渲染及 FFmpeg 封装,05_edit/assemble.py,无外部后期素材,待签约方确认,未签
+脚本,01_project/ 05_edit/,本单 AI 辅助编写,README.md,无附带软件二进制,工具版本列入清单,未签

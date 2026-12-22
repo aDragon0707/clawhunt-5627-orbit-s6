@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project": "Orbit_S6",
+  "title": "First Play",
+  "category": "商业广告类 · 条形音箱使用演示",
+  "order": 5627,
+  "series": "BB-0473/2730",
+  "status": "local_review_unsigned",
+  "agent": "jobs",
+  "author_legal_identity": null,
+  "production": {
+    "method": "Codex-assisted procedural 3D, original keyframes and synthesized audio",
+    "blender": "5.0.0",
+    "build": "a37564c4df7a",
+    "source": "01_project/Orbit_S6.blend",
+    "generator": "01_project/build_scene.py",
+    "engine": "Cycles",
+    "device_used": "NVIDIA GeForce RTX 3060 Laptop GPU / OptiX",
+    "samples": 20,
+    "denoiser": "OPTIX",
+    "color": {
+      "view": "AgX",
+      "look": "AgX - High Contrast",
+      "exposure": -0.57,
+      "display": "sRGB"
+    },
+    "scene": "S01 • First play",
+    "camera": "CAM_S01",
+    "units": "METRIC",
+    "first": 1,
+    "last": 240,
+    "fps": 24,
+    "duration_sec": 10,
+    "resolution": [
+      1280,
+      720
+    ],
+    "armature": "Pick rig",
+    "bones": [
+      "Carrier",
+      "Jaw.L",
+      "Jaw.R",
+      "Probe"
+    ],
+    "simulation": [],
+    "external_scene_dependencies": [],
+    "external_post": true
+  },
+  "render": {
+    "sequence": "04_render/S01/S01_%04d.png",
+    "count": 240,
+    "channels": "RGB",
+    "bits_per_channel": 16,
+    "output_path": "//../04_render/S01/S01_"
+  },
+  "edit": {
+    "project": "05_edit/assemble.py",
+    "tool": "FFmpeg 9.0.2",
+    "score": "05_edit/score.py",
+    "audio_mix": "06_audio/First_Play.wav",
+    "stems": [
+      "06_audio/Motif.wav",
+      "06_audio/Mechanism.wav"
+    ],
+    "pcm": "48000 Hz stereo 16-bit",
+    "movie": "07_output/First_Play.mp4",
+    "codec": "H.264 yuv420p + AAC stereo",
+    "cuts": 0
+  },
+  "preview": {
+    "proxy": "08_preview/S01_proxy.mp4",
+    "contact_sheet": "08_preview/S01_contact.png",
+    "contact_frames": [
+      1,
+      120,
+      240
+    ],
+    "compare": "08_preview/check_%04d.png",
+    "compare_frames": [
+      1,
+      54,
+      104,
+      120,
+      197,
+      240
+    ],
+    "layout": "left source PNG / right decoded master"
+  },
+  "verification": {
+    "scene": "01_project/check_scene.py",
+    "media": "05_edit/verify.py",
+    "hashes": "SHA256SUMS",
+    "shotlist": "shotlist.csv"
+  },
+  "rights": {
+    "status": "DRAFT_UNSIGNED",
+    "granted": false,
+    "third_party_media": [],
+    "bom": "rights/BOM.csv",
+    "draft": "rights/authorization_DRAFT.md",
+    "license_scope": null
+  },
+  "revision": "R2"
+}
